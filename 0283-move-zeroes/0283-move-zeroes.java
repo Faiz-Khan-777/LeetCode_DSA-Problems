@@ -11,18 +11,13 @@ class Solution {
                 nums[i] = nums[j];
                 nums[j] = temp;
                 i++;
-                j++;
-                
+                j++; 
             }
             else
             {
                 j++;
             }
-            
-            
-
         }
-
         return ;
     }
 }
