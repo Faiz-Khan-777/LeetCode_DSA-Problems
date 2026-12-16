@@ -34,7 +34,6 @@ class Solution
 
         }
         return true;
-        
     }
 
     public boolean isPalindrome(String s, int left, int right)
